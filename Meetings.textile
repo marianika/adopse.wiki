@@ -1,6 +1,31 @@
-* Session 1 
-bq. 08/03/2021
- 
-* Session 2 
+*08/03/2021 - 10/03/21*
+* Session 1
+_Περιγραφή_
 
+bq. 1.Δημιουργία Discord ομάδας και προσθήκη όλων των μελών.
+
+bq. 2.Discord κλήση για την πρώτη γνωριμία και εξοικείωση των μελών. 
+
+*17/03/21*
+* Session 2
+_Περιγραφή_
+
+bq. 1.Συζήτηση ιδεών και απόφαση για τον τύπο της εφαρμογής που θα κάνουμε.
+
+bq. 2.Δημιουργία github repository και προσθήκη όλων των μελών.
+
+bq. 3.Ανάθεση αρχικών tasks όπως "Functional Requirements":https://docs.google.com/spreadsheets/d/1rph-Apeto7qHIaOWHzSwP4upKoOMBgg5mO_C2buAoW8/edit#gid=0 .
+
+*23/03/21*
 * Session 3 
+_Περιγραφή_
+
+bq. 1.Ανάθεση ρόλων και δημιουργία project στο visual studio.
+
+*31/03/21*
+* Session 4
+_Περιγραφή_
+
+bq. 1.Συζήτηση και δημιουργία βάσης δεδομένων και er diagram.
+
+bq. 2.Ανάθεση υπολοίπων tasks στα μέλη της ομάδας.
