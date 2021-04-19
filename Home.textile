@@ -5,3 +5,5 @@ Welcome to our wiki!
 * "Meetings":https://github.com/marianika/adopse/wiki/Meetings
 
 * "Database":https://github.com/marianika/adopse/wiki/Database
+
+* "Roles":https://github.com/marianika/adopse/wiki/Roles
