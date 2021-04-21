@@ -7,10 +7,10 @@ bq. Μαρία Νίκα
 bq. Αλέξανδρος Μόσχος,Γιώργος Παπαθανασίου
 
 
-*Front end developer*
+*Front-end developer*
 
 bq. Μιχαήλ Κουσίδης,Γιώργος Παπαθανασίου,Αλέξανδρος Μόσχος
 
-*Back end developer*
+*Back-end developer*
 
 bq. Άρειος Χοσσείνι,Μαρία Νίκα,Μιχαήλ Κουσίδης
