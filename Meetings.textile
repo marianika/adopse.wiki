@@ -29,3 +29,9 @@ _Περιγραφή:_
 bq. 1.Συζήτηση και δημιουργία βάσης δεδομένων και "ER Diagram":https://github.com/marianika/adopse/blob/main/images/er.PNG .
 
 bq. 2.Ανάθεση υπολοίπων tasks στα μέλη της ομάδας.
+
+*21/04/21*
+* Session 5
+_Περιγραφή:_
+
+bq.Τελική ανάθεση FR.
